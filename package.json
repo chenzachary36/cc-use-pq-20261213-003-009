@@ -1,0 +1,15 @@
+{
+  "name": "river-airlink",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "22.23.4"
+  },
+  "scripts": {
+    "build": "node publish-site.js",
+    "start": "node preview.js",
+    "test": "node --test",
+    "profile": "node lab.js"
+  }
+}

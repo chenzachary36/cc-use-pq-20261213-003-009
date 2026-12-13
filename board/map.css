@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #eaf0f7;
+  color: #192e42;
+  font: 16px/1.65 system-ui;
+}
+main {
+  margin: 24px auto;
+  width: 94%;
+  max-width: 1180px;
+}
+header {
+  padding: 18px 4%;
+  background: #142d51;
+  color: white;
+  font-weight: bold;
+  font-size: 21px;
+}
+button,
+input,
+select {
+  font: inherit;
+  border: 1px solid #98b4c9;
+  border-radius: 8px;
+  padding: 7px 12px;
+  max-width: 100%;
+}
+button {
+  background: #174fa1;
+  color: white;
+  cursor: pointer;
+  margin: 3px;
+}
+header button {
+  background: #305586;
+}
+input[type="number"] {
+  width: 100px;
+}
+form,
+article,
+.group {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  margin: 10px 0;
+}
+form {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+label {
+  display: grid;
+}
+canvas {
+  width: 100%;
+  display: block;
+  background: white;
+  border-radius: 14px;
+}
+#drawer:not(:empty) {
+  background: #d6e5fa;
+  padding: 12px;
+}
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+p[role] {
+  color: #8a4c16;
+}
+h2,
+p {
+  margin: 8px 0;
+}
+button:hover {
+  background: #15756f;
+}
+button:disabled {
+  opacity: 0.5;
+}

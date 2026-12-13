@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>过江赶机沙盘</title
+  ><link rel="stylesheet" href="/board/map.css" />
+  <header>
+    花湖 / 过江赶机沙盘 <button id="events">路况</button
+    ><button id="groups">同行组</button>
+  <button id="compare">变时对照</button></header>
+  <main>
+    <form id="query">
+      <label>出发地<select name="from"></select></label>
+      <label
+        >最早出发<input
+          type="time"
+          required
+          name="ready"
+          value="07:00"
+      /></label>
+      <label
+        >到达截止<input
+          type="time"
+          required
+          name="cutoff"
+          value="08:15"
+      /></label>
+      <label
+        >换乘留时<input
+          type="number"
+          required
+          name="buffer"
+          min="1"
+          max="45"
+          value="6"
+      /></label>
+      <label
+        >最多换乘<input
+          type="number"
+          required
+          name="changes"
+          min="0"
+          max="3"
+          value="2"
+      /></label>
+      <button>查车</button>
+    </form>
+    <p role="status"></p>
+    <div id="drawer"></div>
+    <section id="results"></section>
+  </main>
+  <script type="module" src="/board/index.js"></script>
+</html>
